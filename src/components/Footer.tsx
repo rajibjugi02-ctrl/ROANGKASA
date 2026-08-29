@@ -30,7 +30,7 @@ export const Footer: React.FC = () => {
               </div>
               <div>
                 <span className="font-display font-black text-lg text-white">
-                  ROA DIRGANTARA
+                  ROA PENERBANGAN
                 </span>
                 <p className="text-xs text-sky-400 font-medium">SMK Penerbangan Bogor</p>
               </div>
