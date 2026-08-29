@@ -16,6 +16,7 @@ type AdminTab = 'dashboard' | 'beranda' | 'osis' | 'mpk' | 'pks' | 'aspirasi' | 
 
 export const AdminPage: React.FC = () => {
   const {
+    isCloudConnected,
     osisList, addOsis, updateOsis, deleteOsis,
     mpkList, addMpk, updateMpk, deleteMpk,
     pksList, addPks, updatePks, deletePks,
@@ -482,9 +483,12 @@ export const AdminPage: React.FC = () => {
             </div>
             <div className="overflow-hidden flex-1">
               <div className="text-xs font-bold text-white truncate">{adminName}</div>
-              <span className="text-[10px] text-emerald-400 font-medium flex items-center gap-1">
-                <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" /> Online
-              </span>
+              <div className="flex items-center gap-1.5 mt-0.5">
+                <span className={`w-1.5 h-1.5 rounded-full ${isCloudConnected ? 'bg-emerald-400 animate-pulse' : 'bg-amber-400'}`} />
+                <span className={`text-[9px] font-semibold ${isCloudConnected ? 'text-emerald-400' : 'text-amber-300'}`}>
+                  {isCloudConnected ? 'Cloud Realtime Aktif' : 'Penyimpanan Lokal'}
+                </span>
+              </div>
             </div>
           </div>
 
