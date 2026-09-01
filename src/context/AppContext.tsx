@@ -204,10 +204,8 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
 
       // Fetch Aspirasi
       const { data: aspirasiData } = await supabase.from('roa_aspirasi').select('*').order('created_at', { ascending: false });
-      if (aspirasiData && aspirasiData.length > 0) {
+      if (aspirasiData) {
         setAspirasiList(aspirasiData as Aspirasi[]);
-      } else if (aspirasiData && aspirasiData.length === 0) {
-        await supabase.from('roa_aspirasi').insert(INITIAL_ASPIRASI);
       }
 
       // Fetch Profile
