@@ -111,7 +111,7 @@ export const AspirasiPage: React.FC = () => {
           Radar Suara Siswa
         </div>
         <h1 className="font-display font-black text-2xl sm:text-4xl text-slate-900 tracking-tight">
-          Formulir Aspirasi Taruna
+          Formulir Aspirasi Siswa-Siswi
         </h1>
         <p className="text-slate-500 text-xs sm:text-sm leading-relaxed">
           Sampaikan kritik, saran, atau usulan langsung kepada <span className="font-semibold text-slate-700">OSIS</span>, <span className="font-semibold text-slate-700">MPK</span>, atau <span className="font-semibold text-slate-700">PKS</span>. Aspirasimu otomatis tersimpan ke sistem radar.

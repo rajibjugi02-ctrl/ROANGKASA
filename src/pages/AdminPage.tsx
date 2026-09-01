@@ -755,7 +755,7 @@ export const AdminPage: React.FC = () => {
                       <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent pointer-events-none" />
                       <div className="absolute bottom-2 left-2 right-2 text-center">
                         <span className="text-[10px] font-black uppercase text-white tracking-wider bg-black/60 px-2 py-0.5 rounded-md">
-                          Banner Taruna
+                          Banner Siswa
                         </span>
                       </div>
                     </div>
@@ -779,7 +779,7 @@ export const AdminPage: React.FC = () => {
                         <h3 className="font-display font-bold text-base text-slate-900 leading-none">
                           Foto Banner Hero Utama
                         </h3>
-                        <span className="text-[11px] text-slate-400">Foto taruna besar di sebelah kanan judul beranda</span>
+                        <span className="text-[11px] text-slate-400">Foto siswa/hero besar di sebelah kanan judul beranda</span>
                       </div>
                     </div>
                   </div>
@@ -802,7 +802,7 @@ export const AdminPage: React.FC = () => {
                     
                     <div className="flex-1 space-y-2.5">
                       <label className="block text-xs font-bold uppercase tracking-wider text-slate-700">
-                        Upload Foto Taruna / Hero Baru
+                        Upload Foto Siswa / Hero Baru
                       </label>
                       <input
                         type="file"

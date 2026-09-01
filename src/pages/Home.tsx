@@ -106,7 +106,7 @@ export const Home: React.FC = () => {
               </motion.div>
             </div>
 
-            {/* Visual Right (Taruna Illustration & Floating Badge) */}
+            {/* Visual Right (Siswa Illustration & Floating Badge) */}
             <div className="lg:col-span-5 flex justify-center relative mt-2 lg:mt-0">
               <motion.div 
                 initial={{ opacity: 0, scale: 0.9 }}
@@ -117,7 +117,7 @@ export const Home: React.FC = () => {
                 <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden shadow-2xl border border-white/25 bg-gradient-to-b from-blue-600/40 to-blue-950/80 backdrop-blur-md p-2 sm:p-2.5 animate-float">
                   <img
                     src={schoolProfile.heroImage || '/assets/img/Hero.png'}
-                    alt="Taruna SMK Penerbangan"
+                    alt="Siswa-Siswi SMK Penerbangan"
                     className="w-full h-64 sm:h-80 lg:h-[420px] object-cover object-[center_20%] rounded-xl sm:rounded-2xl drop-shadow-xl"
                     onError={(e) => {
                       (e.target as HTMLImageElement).src = 'https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=800&auto=format&fit=crop&q=80';
@@ -280,7 +280,7 @@ export const Home: React.FC = () => {
                 Legislatif & Pengawasan
               </p>
               <p className="text-slate-600 text-sm leading-relaxed mb-6">
-                Menampung aspirasi perwakilan kelas, mengawasi pelaksanaan program OSIS, dan memimpin musyawarah taruna.
+                Menampung aspirasi perwakilan kelas, mengawasi pelaksanaan program OSIS, dan memimpin musyawarah perwakilan siswa.
               </p>
             </div>
 

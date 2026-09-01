@@ -21,7 +21,7 @@ export const VISI_MISI_DATA: Record<string, VisiMisi> = {
       'Menyelenggarakan berbagai kegiatan positif yang dapat mewadahi serta mengembangkan minat dan bakat seluruh siswa.',
       'Membangun komunikasi yang harmonis dan efektif antara siswa, guru, serta pihak sekolah.',
       'Turut serta aktif dalam meningkatkan kedisiplinan dan pembentukan karakter positif di lingkungan sekolah.',
-      'Meningkatkan rasa solidaritas, jiwa kepemimpinan, dan kepedulian sosial di kalangan taruna/taruni.'
+      'Meningkatkan rasa solidaritas, jiwa kepemimpinan, dan kepedulian sosial di kalangan siswa-siswi.'
     ]
   },
   mpk: {
@@ -57,7 +57,7 @@ export const OSIS_ANGGOTA: Anggota[] = [
     jabatan: 'Ketua OSIS',
     foto: '/uploads/osis/69f3ec8c94c5b.jpg',
     visi: 'Mewujudkan kepengurusan OSIS yang berintegritas, responsif terhadap kemajuan era dirgantara modern, dan solutif.',
-    misi: 'Mengoptimalkan potensi 10 Seksi Bidang untuk menciptakan program kerja yang berdampak nyata bagi seluruh taruna/taruni.',
+    misi: 'Mengoptimalkan potensi 10 Seksi Bidang untuk menciptakan program kerja yang berdampak nyata bagi seluruh siswa-siswi.',
     urutan: 1,
     tag: 'Pimpinan Utama'
   },
@@ -110,7 +110,7 @@ export const MPK_ANGGOTA: Anggota[] = [
     jabatan: 'Wakil Ketua MPK 1 & 2',
     foto: '/uploads/mpk/69f48cde0665f.jpg',
     visi: 'Menguatkan jejaring perwakilan aspirasi dari seluruh tingkatan kelas.',
-    misi: 'Menjembatani musyawarah siswa dan mengawal rekomendasi kebijakan taruna.',
+    misi: 'Menjembatani musyawarah siswa dan mengawal rekomendasi kebijakan siswa.',
     urutan: 2,
     tag: 'Wakil Presidium'
   },
@@ -139,8 +139,8 @@ export const MPK_ANGGOTA: Anggota[] = [
     nama: 'Adhitya Galuh Hermawan, Ardene Tito Atreyu, Giani Eka Lestari, Jovan Pramuditya, Mega Diva Aulia, Muhammad Dafa Triaji, Raden Damar Firdausyah Putra Ridwan',
     jabatan: 'Anggota Perwakilan Tingkat 1 (Kelas X)',
     foto: '/uploads/mpk/69fc4ca71820b.jpg',
-    visi: 'Menghimpun dinamika serta aspirasi taruna tingkat awal secara intensif.',
-    misi: 'Mewakili suara taruna baru dalam forum musyawarah perwakilan kelas.',
+    visi: 'Menghimpun dinamika serta aspirasi siswa tingkat awal secara intensif.',
+    misi: 'Mewakili suara siswa baru dalam forum musyawarah perwakilan kelas.',
     urutan: 5,
     tag: 'Komisi Tingkat 1'
   },
@@ -162,7 +162,7 @@ export const PKS_ANGGOTA: Anggota[] = [
     nama: 'Satria Yuko Bagaskara & Muhammad Raja Herlambang',
     jabatan: 'Komandan & Wakil Komandan PKS',
     foto: '/uploads/pks/69f4535d90b40.jpg',
-    visi: 'Menjadikan PKS sebagai garda terdepan penegak disiplin, kehormatan dan kebanggaan taruna.',
+    visi: 'Menjadikan PKS sebagai garda terdepan penegak disiplin, kehormatan dan kebanggaan siswa-siswi.',
     misi: 'Memimpin pengamanan apel harian, upacara bendera, dan patroli lingkungan sekolah.',
     urutan: 1,
     tag: 'Komando Utama'
@@ -182,7 +182,7 @@ export const PKS_ANGGOTA: Anggota[] = [
     nama: 'Chelsea Nurfadila Amran, Aurantiasya Naura Shafana & Fellsya Love Qia',
     jabatan: 'Bendahara 1, 2 & 3',
     foto: '/uploads/pks/69f457b5779ac.jpg',
-    visi: 'Manajemen perbekalan dan operasional perlengkapan ketertiban taruna.',
+    visi: 'Manajemen perbekalan dan operasional perlengkapan ketertiban siswa.',
     misi: 'Mengelola logistik perlengkapan patroli dan kas internal kesatuan PKS.',
     urutan: 3,
     tag: 'Logistik & Kas'
@@ -202,7 +202,7 @@ export const PKS_ANGGOTA: Anggota[] = [
     nama: 'Mahdan Zakka Hafiyyan, Dzaki Waldan Falah, Maulana Satria Wicaksana, Azriel El Sabiil Soeherman, Sopian Adriansah, Shacka Ridhoaji Prakoso, M. Zahran Rasyad Ayyash & Yudhistira Restu Alfitra',
     jabatan: 'Divisi Penegak Ketertiban (Algojo / Satgas)',
     foto: '/uploads/pks/69f47230773bd.jpg',
-    visi: 'Ketegasan dan kepatuhan mutlak terhadap aturan tata tertib taruna dirgantara.',
+    visi: 'Ketegasan dan kepatuhan mutlak terhadap aturan tata tertib siswa dirgantara.',
     misi: 'Melaksanakan razia kerapian atribut seragam, keterlambatan, dan pencegahan pelanggaran.',
     urutan: 5,
     tag: 'Satgas Ketertiban'
@@ -212,7 +212,7 @@ export const PKS_ANGGOTA: Anggota[] = [
     nama: 'Bagus Satrio S., Fadli Sobar, Amirul Haq & Khairul Azri Putra Ervian',
     jabatan: 'Divisi Pembinaan Mental & Rohani',
     foto: '/uploads/pks/69f47294119eb.jpg',
-    visi: 'Membangun karakter taruna yang taat ibadah dan berakhlak terpuji.',
+    visi: 'Membangun karakter siswa yang taat ibadah dan berakhlak terpuji.',
     misi: 'Mengkoordinasikan ketertiban ibadah bersama, shalat berjamaah, dan kegiatan keagamaan.',
     urutan: 6,
     tag: 'Pembinaan Rohani'
@@ -224,12 +224,12 @@ export const SEKBID_DATA: SekbidData[] = [
     id: 1,
     nama: 'SEKBID 1',
     judulLengkap: 'Pembinaan Keimanan & Ketaqwaan Terhadap Tuhan Yang Maha Esa',
-    deskripsi1: 'Bidang 1 berkomitmen menjadi garda terdepan dalam memupuk nilai religiusitas, toleransi, dan budi pekerti luhur bagi seluruh taruna/taruni SMK Penerbangan Bogor.',
+    deskripsi1: 'Bidang 1 berkomitmen menjadi garda terdepan dalam memupuk nilai religiusitas, toleransi, dan budi pekerti luhur bagi seluruh siswa-siswi SMK Penerbangan Bogor.',
     deskripsi2: 'Kami berfokus pada penguatan spiritual, pembinaan ibadah harian, perayaan hari besar keagamaan, serta penanaman akhlak mulia sebagai pondasi utama calon abdi bangsa.',
     foto: '/assets/img/bidang_1.jpg',
     programKerja: [
       'Peringatan Hari Besar Keagamaan (PHBK)',
-      'Kajian & Pembinaan Rohani Rutin Taruna',
+      'Kajian & Pembinaan Rohani Rutin Siswa',
       'Pengawasan Sholat Berjamaah & Ibadah Bersama',
       'Bakti Sosial & Santunan Berbagi Ramadhan'
     ],
@@ -238,15 +238,15 @@ export const SEKBID_DATA: SekbidData[] = [
   {
     id: 2,
     nama: 'SEKBID 2',
-    judulLengkap: 'Pembinaan Karakter, Budi Pekerti Luhur & Kedisiplinan Taruna',
+    judulLengkap: 'Pembinaan Karakter, Budi Pekerti Luhur & Kedisiplinan Siswa',
     deskripsi1: 'Bidang 2 berkomitmen menegakkan marwah tata krama, etika keperwiraan, serta sikap saling menghormati antara senior, junior, guru, dan staf sekolah.',
     deskripsi2: 'Kami menumbuhkan nilai-nilai integritas, sopan santun 5S (Senyum, Salam, Sapa, Sopan, Santun), dan kepedulian terhadap budaya kebersihan lingkungan.',
     foto: '/assets/img/Bidang_2.jpg',
     programKerja: [
       'Sosialisasi & Gerakan 5S di Lingkungan Sekolah',
-      'Pendidikan Karakter & Etiket Taruna Penerbangan',
+      'Pendidikan Karakter & Etiket Siswa Penerbangan',
       'Razia Kebersihan & Kerapian Kelas Bersama',
-      'Program Duta Karakter & Taruna Teladan'
+      'Program Duta Karakter & Siswa Teladan'
     ],
     koordinator: 'Koordinator Sekbid 2'
   },
@@ -269,12 +269,12 @@ export const SEKBID_DATA: SekbidData[] = [
     id: 4,
     nama: 'SEKBID 4',
     judulLengkap: 'Pembinaan Prestasi Akademik, Seni, Olahraga & Kedirgantaraan',
-    deskripsi1: 'Bidang 4 mewadahi dan mengasah bakat minat taruna di bidang sains penerbangan, aeromodelling, olahraga prestasi, dan ekspresi seni budaya.',
-    deskripsi2: 'Kami mendorong taruna untuk aktif berpartisipasi dalam kejuaraan tingkat kota, provinsi, hingga nasional demi mengharumkan nama almamater.',
+    deskripsi1: 'Bidang 4 mewadahi dan mengasah bakat minat siswa di bidang sains penerbangan, aeromodelling, olahraga prestasi, dan ekspresi seni budaya.',
+    deskripsi2: 'Kami mendorong siswa-siswi untuk aktif berpartisipasi dalam kejuaraan tingkat kota, provinsi, hingga nasional demi mengharumkan nama almamater.',
     foto: '/assets/img/Bidang_5.jpg',
     programKerja: [
       'Pekan Olahraga & Seni Antar Kelas (Classmeeting)',
-      'Kompetisi Aeromodelling & Drone Racing Taruna',
+      'Kompetisi Aeromodelling & Drone Racing Siswa',
       'Bimbingan Lomba LKS & Olimpiade Kejuruan',
       'Pameran Karya Inovasi Teknologi Penerbangan'
     ],
@@ -284,12 +284,12 @@ export const SEKBID_DATA: SekbidData[] = [
     id: 5,
     nama: 'SEKBID 5',
     judulLengkap: 'Pembinaan Demokrasi, HAM, Pendidikan Politik & Lingkungan Hidup',
-    deskripsi1: 'Bidang 5 mendidik taruna agar memiliki kesadaran berorganisasi yang demokratis, menghormati hak asasi sesama, dan peduli terhadap kelestarian lingkungan.',
+    deskripsi1: 'Bidang 5 mendidik siswa agar memiliki kesadaran berorganisasi yang demokratis, menghormati hak asasi sesama, dan peduli terhadap kelestarian lingkungan.',
     deskripsi2: 'Kami mengawal pelaksanaan pemilihan umum Ketua OSIS secara Luber Jurdil serta gerakan penghijauan (Go Green) di kawasan kampus penerbangan.',
     foto: '/assets/img/Bidang_5.jpg',
     programKerja: [
       'Pemilihan Umum Ketua & Wakil OSIS (Pemilos)',
-      'Latihan Dasar Kepemimpinan Taruna (LDKT)',
+      'Latihan Dasar Kepemimpinan Siswa (LDKS)',
       'Gerakan Kampus Hijau & Penanaman Pohon',
       'Forum Dialog Terbuka Siswa & Manajemen Sekolah'
     ],
@@ -300,10 +300,10 @@ export const SEKBID_DATA: SekbidData[] = [
     nama: 'SEKBID 6',
     judulLengkap: 'Pembinaan Kreativitas, Keterampilan & Kewirausahaan (Entrepreneurship)',
     deskripsi1: 'Bidang 6 menumbuhkan jiwa inovasi, kemandirian finansial, serta keterampilan vokasional praktis di era industri 4.0.',
-    deskripsi2: 'Kami mengelola stan bazar kewirausahaan siswa, merchandise resmi taruna, dan workshop keterampilan teknis yang bernilai ekonomis tinggi.',
+    deskripsi2: 'Kami mengelola stan bazar kewirausahaan siswa, merchandise resmi siswa, dan workshop keterampilan teknis yang bernilai ekonomis tinggi.',
     foto: '/assets/img/Bidang_6.jpg',
     programKerja: [
-      'Bazaar & Festival Entrepreneur Taruna',
+      'Bazaar & Festival Entrepreneur Siswa',
       'Produksi & Penjualan Merchandise Resmi ROA',
       'Workshop Digital Marketing & E-Commerce',
       'Koperasi Siswa & Pengelolaan Dana Usaha Mandiri'
@@ -313,12 +313,12 @@ export const SEKBID_DATA: SekbidData[] = [
   {
     id: 7,
     nama: 'SEKBID 7',
-    judulLengkap: 'Pembinaan Kualitas Jasmani, Kesehatan & Gizi Taruna',
-    deskripsi1: 'Bidang 7 berfokus pada ketahanan fisik prima (Samapta), kesegaran jasmani, serta edukasi pola hidup sehat dan bebas narkoba bagi taruna penerbangan.',
-    deskripsi2: 'Kami berkolaborasi dengan PMR dan UKS untuk memantau standar kesehatan taruna, tes samapta berkala, serta penanganan pertolongan pertama.',
+    judulLengkap: 'Pembinaan Kualitas Jasmani, Kesehatan & Gizi Siswa',
+    deskripsi1: 'Bidang 7 berfokus pada ketahanan fisik prima (Samapta), kesegaran jasmani, serta edukasi pola hidup sehat dan bebas narkoba bagi siswa-siswi penerbangan.',
+    deskripsi2: 'Kami berkolaborasi dengan PMR dan UKS untuk memantau standar kesehatan siswa, tes samapta berkala, serta penanganan pertolongan pertama.',
     foto: '/assets/img/Bidang_6.jpg',
     programKerja: [
-      'Tes Kesamaptaan Jasmani Berkala Taruna',
+      'Tes Kesamaptaan Jasmani Berkala Siswa',
       'Senam Pagi Bersama & Jalan Sehat Dirgantara',
       'Penyuluhan Bahaya Narkoba & Rokok Bersama BNN',
       'Operasional & Pendampingan Posko UKS Sekolah'
@@ -330,11 +330,11 @@ export const SEKBID_DATA: SekbidData[] = [
     nama: 'SEKBID 8',
     judulLengkap: 'Pembinaan Sastra, Bahasa, Budaya & Publikasi Kreatif',
     deskripsi1: 'Bidang 8 mengembangkan apresiasi karya sastra, jurnalistik sekolah, majalah dinding, dan konten publikasi inspiratif bagi seluruh siswa.',
-    deskripsi2: 'Kami mendokumentasikan setiap momen penting sekolah, meliput prestasi taruna, dan menerbitkan buletin berkala Radar Dirgantara.',
+    deskripsi2: 'Kami mendokumentasikan setiap momen penting sekolah, meliput prestasi siswa-siswi, dan menerbitkan buletin berkala Radar Dirgantara.',
     foto: '/assets/img/Bidang_3.jpg',
     programKerja: [
       'Penerbitan Mading Digital & Majalah Radar Siswa',
-      'Liputan Jurnalistik & Podcast Suara Taruna',
+      'Liputan Jurnalistik & Podcast Suara Siswa',
       'Lomba Menulis Puisi, Cerpen & Esai Kebangsaan',
       'Pentas Budaya Nusantara & Teater Siswa'
     ],
@@ -359,7 +359,7 @@ export const SEKBID_DATA: SekbidData[] = [
     id: 10,
     nama: 'SEKBID 10',
     judulLengkap: 'Pembinaan Komunikasi Bahasa Asing & Wawasan Global Aviation',
-    deskripsi1: 'Bidang 10 mempersiapkan taruna untuk fasih berkomunikasi dalam bahasa internasional (khususnya English for Aviation & ICAO Standards).',
+    deskripsi1: 'Bidang 10 mempersiapkan siswa-siswi untuk fasih berkomunikasi dalam bahasa internasional (khususnya English for Aviation & ICAO Standards).',
     deskripsi2: 'Kami menyelenggarakan English Day, Aviation Vocabulary Club, debate competition, serta sharing session alumni yang berkarir di maskapai internasional.',
     foto: '/assets/img/bidang_1.jpg',
     programKerja: [
@@ -375,7 +375,7 @@ export const SEKBID_DATA: SekbidData[] = [
 export const INITIAL_ASPIRASI: Aspirasi[] = [
   {
     id: 'asp-1',
-    nama: 'Taruna Angkatan 2025',
+    nama: 'Siswa Angkatan 2025',
     kelas: 'XII Airframe Powerplant 1',
     tujuan: 'osis',
     kategori: 'Saran',
@@ -388,11 +388,11 @@ export const INITIAL_ASPIRASI: Aspirasi[] = [
   },
   {
     id: 'asp-2',
-    nama: 'Taruni Kelas XI',
+    nama: 'Siswi Kelas XI',
     kelas: 'XI Avionic 2',
     tujuan: 'pks',
     kategori: 'Fasilitas',
-    judul: 'Penerangan & Jalur Masuk Parkiran Taruna',
+    judul: 'Penerangan & Jalur Masuk Parkiran Siswa',
     isi: 'Lampu penerangan di area parkir timur agak redup saat sore hari setelah apel. Mohon bantuan koordinasi tim PKS untuk penertiban dan penambahan titik lampu.',
     waktu: '2026-08-27 18:15:20',
     tampil: true,
@@ -406,7 +406,7 @@ export const INITIAL_ASPIRASI: Aspirasi[] = [
     tujuan: 'mpk',
     kategori: 'Kritik',
     judul: 'Sosialisasi Program Kerja MPK ke Kelas X Baru',
-    isi: 'Banyak rekan taruna tingkat 1 yang belum memahami alur pengaduan aspirasi melalui perwakilan kelas. Mohon diadakan roadshow singkat oleh MPK.',
+    isi: 'Banyak rekan siswa tingkat 1 yang belum memahami alur pengaduan aspirasi melalui perwakilan kelas. Mohon diadakan roadshow singkat oleh MPK.',
     waktu: '2026-08-26 09:40:11',
     tampil: true,
     likes: 38,
@@ -427,12 +427,12 @@ export const INITIAL_ASPIRASI: Aspirasi[] = [
   },
   {
     id: 'asp-5',
-    nama: 'Anonymous Taruna',
+    nama: 'Siswa Anonim',
     kelas: 'XI Mesin Penerbangan',
     tujuan: 'pks',
     kategori: 'Saran',
-    judul: 'Pemeriksaan Rutin Atribut Baret & Sepatu Taruna',
-    isi: 'Apresiasi untuk PKS yang selalu sigap saat apel pagi. Mohon tetap humanis dan memberikan edukasi tata cara perawatan baret taruna yang baik.',
+    judul: 'Pemeriksaan Rutin Atribut Baret & Sepatu Siswa',
+    isi: 'Apresiasi untuk PKS yang selalu sigap saat apel pagi. Mohon tetap humanis dan memberikan edukasi tata cara perawatan baret siswa yang baik.',
     waktu: '2026-08-24 07:45:00',
     tampil: true,
     likes: 19,

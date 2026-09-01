@@ -63,7 +63,7 @@ export const OsisPage: React.FC = () => {
               transition={{ delay: 0.4 }}
               className="text-blue-100 text-xs sm:text-base leading-relaxed"
             >
-              Organisasi Siswa Intra Sekolah (OSIS) adalah motor penggerak kreativitas, kepemimpinan, dan kegiatan taruna/taruni di SMK Penerbangan Bogor yang menaungi 10 Seksi Bidang operasional.
+              Organisasi Siswa Intra Sekolah (OSIS) adalah motor penggerak kreativitas, kepemimpinan, dan kegiatan siswa-siswi di SMK Penerbangan Bogor yang menaungi 10 Seksi Bidang operasional.
             </motion.p>
 
             <motion.div 

@@ -8,7 +8,7 @@ export const StatsTicker: React.FC = () => {
 
   const stats = [
     {
-      label: schoolProfile.statsTarunaLabel || 'Taruna & Taruni',
+      label: schoolProfile.statsTarunaLabel || 'Siswa & Siswi',
       value: schoolProfile.statsTarunaValue || '1.200+',
       desc: schoolProfile.statsTarunaDesc || 'Siswa SMK Penerbangan',
       icon: Users,

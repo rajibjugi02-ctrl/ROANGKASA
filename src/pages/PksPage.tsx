@@ -52,7 +52,7 @@ export const PksPage: React.FC = () => {
               transition={{ delay: 0.4 }}
               className="text-rose-100 text-xs sm:text-base leading-relaxed"
             >
-              Patroli Keamanan Sekolah (PKS) adalah korps kesatuan yang bertugas menjaga marwah ketertiban, keamanan, kedisiplinan apel harian, dan kepatuhan atribut seragam taruna/taruni.
+              Patroli Keamanan Sekolah (PKS) adalah korps kesatuan yang bertugas menjaga marwah ketertiban, keamanan, kedisiplinan apel harian, dan kepatuhan atribut seragam siswa-siswi.
             </motion.p>
 
             <motion.div 
@@ -88,7 +88,7 @@ export const PksPage: React.FC = () => {
             <div className="w-10 h-10 rounded-2xl bg-rose-50 text-rose-700 border border-rose-200 flex items-center justify-center mb-3 sm:mb-4">
               <ShieldCheck className="w-5 h-5" />
             </div>
-            <h3 className="font-bold text-slate-900 text-base sm:text-lg mb-1.5 sm:mb-2">Penegakan Atribut Taruna</h3>
+            <h3 className="font-bold text-slate-900 text-base sm:text-lg mb-1.5 sm:mb-2">Penegakan Atribut Siswa</h3>
             <p className="text-slate-600 text-xs sm:text-sm leading-relaxed">
               Memastikan kepatuhan pemakaian baret, sepatu dinas, papan nama, dan kerapian rambut siswa sesuai standar kedisiplinan.
             </p>
@@ -124,7 +124,7 @@ export const PksPage: React.FC = () => {
             </div>
             <h3 className="font-bold text-slate-900 text-base sm:text-lg mb-1.5 sm:mb-2">Jiwa Korsa & Solidaritas</h3>
             <p className="text-slate-600 text-xs sm:text-sm leading-relaxed">
-              Menumbuhkan rasa persaudaraan antar taruna dengan pendekatan kedisiplinan yang tegas, santun, dan humanis.
+              Menumbuhkan rasa persaudaraan antar siswa-siswi dengan pendekatan kedisiplinan yang tegas, santun, dan humanis.
             </p>
           </motion.div>
         </div>

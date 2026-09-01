@@ -11,7 +11,7 @@ import { supabase, isSupabaseConfigured } from '../lib/supabase';
 
 const INITIAL_SCHOOL_PROFILE: SchoolProfile = {
   statsTarunaValue: '1.200+',
-  statsTarunaLabel: 'Taruna & Taruni',
+  statsTarunaLabel: 'Siswa & Siswi',
   statsTarunaDesc: 'Siswa SMK Penerbangan',
   statsSekbidValue: '10 Sekbid',
   statsSekbidDesc: 'Bidang Pembinaan Terpadu',
@@ -216,7 +216,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
         setSchoolProfile({
           heroImage: profileData.hero_image,
           statsTarunaValue: profileData.stats_taruna_value || '1.200+',
-          statsTarunaLabel: profileData.stats_taruna_label || 'Taruna & Taruni',
+          statsTarunaLabel: profileData.stats_taruna_label || 'Siswa & Siswi',
           statsTarunaDesc: profileData.stats_taruna_desc || 'Siswa SMK Penerbangan',
           statsSekbidValue: profileData.stats_sekbid_value || '10 Sekbid',
           statsSekbidDesc: profileData.stats_sekbid_desc || 'Bidang Pembinaan Terpadu',
@@ -403,7 +403,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
   }): Aspirasi => {
     const newAspirasi: Aspirasi = {
       id: `asp-${Date.now()}`,
-      nama: data.nama || 'Taruna Anonim',
+      nama: data.nama || 'Siswa Anonim',
       tujuan: data.tujuan,
       kategori: data.kategori,
       judul: data.judul,

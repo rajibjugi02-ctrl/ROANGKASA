@@ -55,7 +55,7 @@ export const MpkPage: React.FC = () => {
               transition={{ delay: 0.4 }}
               className="text-emerald-100 text-xs sm:text-base leading-relaxed"
             >
-              MPK adalah representasi suara demokratis siswa yang bertugas menampung dan mengkaji aspirasi taruna, mengawasi keterlaksanaan program kerja OSIS, serta memimpin sidang permusyawaratan taruna.
+              MPK adalah representasi suara demokratis siswa yang bertugas menampung dan mengkaji aspirasi siswa, mengawasi keterlaksanaan program kerja OSIS, serta memimpin sidang permusyawaratan perwakilan kelas.
             </motion.p>
 
             <motion.div 
@@ -127,7 +127,7 @@ export const MpkPage: React.FC = () => {
             </div>
             <h3 className="font-bold text-slate-900 text-base sm:text-lg mb-1.5 sm:mb-2">3. Fungsi Musyawarah</h3>
             <p className="text-slate-600 text-xs sm:text-sm leading-relaxed">
-              Menyelenggarakan Sidang Pleno, Musyawarah Taruna (Mustar), dan Laporan Pertanggungjawaban (LPJ).
+              Menyelenggarakan Sidang Pleno, Musyawarah Siswa (Musis), dan Laporan Pertanggungjawaban (LPJ).
             </p>
           </motion.div>
         </div>
