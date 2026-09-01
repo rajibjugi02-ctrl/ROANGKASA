@@ -1431,13 +1431,22 @@ export const AdminPage: React.FC = () => {
                                 value={item.status}
                                 onChange={(e) => {
                                   updateStatusAspirasi(item.id, e.target.value as any);
-                                  triggerToast(`Status aspirasi diperbarui menjadi: ${e.target.value}`);
+                                  triggerToast(`Status aspirasi diubah menjadi: ${e.target.value}`);
                                 }}
-                                className="px-2.5 py-1 rounded-lg bg-slate-50 border border-slate-300 text-xs font-semibold text-slate-800"
+                                className={`px-2.5 py-1.5 rounded-lg border text-xs font-bold transition-colors cursor-pointer ${
+                                  item.status === 'Diterima'
+                                    ? 'bg-emerald-50 text-emerald-700 border-emerald-300'
+                                    : item.status === 'Ditindaklanjuti'
+                                    ? 'bg-blue-50 text-blue-700 border-blue-300'
+                                    : item.status === 'Ditolak'
+                                    ? 'bg-rose-50 text-rose-700 border-rose-300'
+                                    : 'bg-amber-50 text-amber-700 border-amber-300'
+                                }`}
                               >
-                                <option value="Diterima">Diterima</option>
-                                <option value="Diproses">Diproses</option>
-                                <option value="Ditindaklanjuti">Ditindaklanjuti</option>
+                                <option value="Menunggu">⏳ Menunggu (Review)</option>
+                                <option value="Diterima">✓ Diterima</option>
+                                <option value="Ditindaklanjuti">⚡ Ditindaklanjuti</option>
+                                <option value="Ditolak">✕ Ditolak</option>
                               </select>
                             </td>
                             <td className="px-4 sm:px-5 py-3.5 text-center whitespace-nowrap">

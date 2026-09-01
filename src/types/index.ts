@@ -12,7 +12,7 @@ export interface Aspirasi {
   waktu: string;
   tampil: boolean;
   likes: number;
-  status: 'Diterima' | 'Diproses' | 'Ditindaklanjuti';
+  status: 'Menunggu' | 'Diterima' | 'Diproses' | 'Ditindaklanjuti' | 'Ditolak';
 }
 
 export interface Anggota {

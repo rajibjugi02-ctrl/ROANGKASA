@@ -71,7 +71,7 @@ interface AppContextType {
   }) => Aspirasi;
   toggleTampilAspirasi: (id: string) => void;
   deleteAspirasi: (id: string) => void;
-  updateStatusAspirasi: (id: string, status: 'Diterima' | 'Diproses' | 'Ditindaklanjuti') => void;
+  updateStatusAspirasi: (id: string, status: 'Menunggu' | 'Diterima' | 'Diproses' | 'Ditindaklanjuti' | 'Ditolak') => void;
   toggleLikeAspirasi: (id: string) => void;
   userLikedIds: string[];
 
@@ -409,7 +409,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       waktu: 'Baru saja',
       tampil: true,
       likes: 0,
-      status: 'Diterima',
+      status: 'Menunggu',
     };
     setAspirasiList(prev => [newAspirasi, ...prev]);
     if (isSupabaseConfigured && supabase) {
@@ -434,7 +434,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     }
   };
 
-  const updateStatusAspirasi = async (id: string, status: 'Diterima' | 'Diproses' | 'Ditindaklanjuti') => {
+  const updateStatusAspirasi = async (id: string, status: 'Menunggu' | 'Diterima' | 'Diproses' | 'Ditindaklanjuti' | 'Ditolak') => {
     setAspirasiList(prev => prev.map(a => a.id === id ? { ...a, status } : a));
     if (isSupabaseConfigured && supabase) {
       await supabase.from('roa_aspirasi').update({ status }).eq('id', id);
